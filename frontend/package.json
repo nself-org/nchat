@@ -145,7 +145,7 @@
     "nodemailer": "^10.1.4",
     "nuqs": "^2.8.9",
     "otplib": "^13.2.1",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "pg": "^8.20.0",
     "qrcode": "^1.5.4",
     "qrcode.react": "^4.2.0",
